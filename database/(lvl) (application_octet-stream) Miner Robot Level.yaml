@@ -1,0 +1,20 @@
+Name: Miner Robot Level
+Description: DOS game by Michael Luther.
+FileNameExtensions: ["lvl"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "\0\0MR"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "MONSTERS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TELEPORT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TERROR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "KILL"
+    CaseSensitive: false

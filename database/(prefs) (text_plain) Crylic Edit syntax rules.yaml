@@ -1,0 +1,26 @@
+Name: Crylic Edit syntax rules
+URL: "https://crylicgames.itch.io/crylicedit"
+FileNameExtensions: ["prefs"]
+MimeType: text/plain
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "# Crylic Edit Default Syntax Rules (V1."
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "IDENTIFIER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DELIMITER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COMMENT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "KEYWORD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LITERAL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TYPE"
+    CaseSensitive: false

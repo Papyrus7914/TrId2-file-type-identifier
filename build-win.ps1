@@ -2,10 +2,14 @@ Function Info($msg) {
   Write-Host -ForegroundColor DarkGreen "`nINFO: $msg`n"
 }
 
+Function Error($msg) {
+  Write-Host -ForegroundColor Red "`n`nERROR: $msg"
+  exit 1
+}
+
 Function CheckReturnCodeOfPreviousCommand($msg) {
-  if(-Not $?) {
-    Write-Error "${msg}. Error code: $LastExitCode"
-    exit 1
+  if ($LASTEXITCODE -ne 0) {
+    Error "${msg}. Error code: $LASTEXITCODE"
   }
 }
 

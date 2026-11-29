@@ -1,0 +1,14 @@
+Name: Legato DataBase Design File
+URL: "https://en.wikipedia.org/wiki/IBM_Works"
+FileNameExtensions: ["ldf", "lde"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "LEGATO\0\0\0\0\0\0\0\0\0\0DB"
+    CaseSensitive: true
+  - Pos: 48
+    AsciiString: "Database Design File"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: ".LDB"
+    CaseSensitive: false

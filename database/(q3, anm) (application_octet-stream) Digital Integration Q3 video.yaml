@@ -1,0 +1,12 @@
+Name: Digital Integration Q3 video
+Description: Used in Apache Longbow.
+URL: "https://www.mobygames.com/game/1739/apache/"
+FileNameExtensions: ["q3", "anm"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "ANIM"
+    CaseSensitive: true
+  - Pos: 6
+    #        @
+    Bytes: [0x40, 0x01]

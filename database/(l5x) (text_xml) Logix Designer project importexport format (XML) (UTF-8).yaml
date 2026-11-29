@@ -4,10 +4,10 @@ FileNameExtensions: ["l5x"]
 MimeType: text/xml
 DetectionPatterns:
   - Pos: 0
-    AsciiString: "\xEF\xBB\xBF<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r\n<"
+    AsciiString: "\xEF\xBB\xBF<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>"
     CaseSensitive: true
   - Pos: any
-    AsciiString: "REFERENCES DECORATEDDATA CONTEXT DEPENDENCIES FORCEPROTECTEDENCODING ALLPROJDOCTRANS"
+    AsciiString: "FORCEPROTECTEDENCODING ALLPROJDOCTRANS"
     CaseSensitive: false
   - Pos: any
     AsciiString: "RSLOGIX5000CONTENT SCHEMAREVISION"
@@ -25,16 +25,13 @@ DetectionPatterns:
     AsciiString: "EXTERNALACCESS"
     CaseSensitive: false
   - Pos: any
-    AsciiString: "DATATYPES USE"
+    AsciiString: "DECORATEDDATA"
     CaseSensitive: false
   - Pos: any
     AsciiString: "EXPORTOPTIONS"
     CaseSensitive: false
   - Pos: any
     AsciiString: "MEMBER NAME"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "XML VERSION"
     CaseSensitive: false
   - Pos: any
     AsciiString: "EXPORTDATE"
@@ -49,16 +46,13 @@ DetectionPatterns:
     AsciiString: "TARGETTYPE"
     CaseSensitive: false
   - Pos: any
+    AsciiString: "DATATYPES"
+    CaseSensitive: false
+  - Pos: any
     AsciiString: "CLASS"
     CaseSensitive: false
   - Pos: any
-    AsciiString: "OWNER"
-    CaseSensitive: false
-  - Pos: any
     AsciiString: "RADIX"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "UTF-8"
     CaseSensitive: false
   - Pos: any
     AsciiString: "WRITE"

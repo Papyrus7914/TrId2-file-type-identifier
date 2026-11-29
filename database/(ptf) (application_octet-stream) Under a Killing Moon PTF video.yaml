@@ -1,0 +1,20 @@
+Name: Under a Killing Moon PTF video
+URL: "https://wiki.multimedia.cx/index.php/Flic_Video#Under_a_Killing_Moon_PTF"
+FileNameExtensions: ["ptf"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 4
+    AsciiString: ".PTF\0\x01"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "WAVEFMT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "WVRIFF"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".PTF"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DATA"
+    CaseSensitive: false

@@ -1,0 +1,20 @@
+Name: Adeline XCF Video
+URL: "https://wiki.multimedia.cx/index.php/Adeline_XCF"
+FileNameExtensions: ["acf"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "FrameLen\xF4"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "DLTFRAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "KEYFRAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NULCHUNK"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PALETTE"
+    CaseSensitive: false

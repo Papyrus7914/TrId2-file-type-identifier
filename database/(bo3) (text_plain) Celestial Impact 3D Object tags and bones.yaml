@@ -1,0 +1,14 @@
+Name: Celestial Impact 3D Object tags and bones
+URL: "https://www.celestialimpact.com/"
+FileNameExtensions: ["bo3"]
+MimeType: text/plain
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "bo3_magic BO3M\r\nbo3_version 1\r\n\r\nlw_path \""
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "NUM_BONES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NUM_TAGS"
+    CaseSensitive: false

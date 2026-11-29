@@ -1,0 +1,44 @@
+Name: FastBasic ST compiled Executable (v1.1)
+URL: "https://github.com/MaterzokMateusz/AtariSTGameBasic"
+FileNameExtensions: ["prg"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "`\x1A\0\0\xA1\x90\0\0"
+    CaseSensitive: true
+  - Pos: 814
+    AsciiString: "FastBasic ST needs about 1MB RAM.\r\n"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "DISK \0 WAS NOT WRITTEN\0 FASTBAS.TOS MUST BE IN THIS FOLDER TO MAKE A BOOT DISK\0 THIS FASTBAS.TOS CANNOT MAKE BOOT DISKS\0 CANNOT WRITE THERE - DISK IN DRIVE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ARRAY INDEX OUT OF RANGE\0DIVISION BY ZERO\0BREAK\0OUT OF MEMORY\0ILLEGAL ARGUMENT\0GRAPHICS NEED A COLOUR MONITOR\0BUS ERROR (BAD PEEK"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ")\0ADDRESS ERROR\0ILLEGAL INSTRUCTION\0CRASH (EXCEPTION)\0OUT OF DATA\0READ TYPE MISMATCH\0FILE NOT FOUND"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NU FASTBASIC ST  \0 BYTES FREE\0 F1 HELP F2 SAVE F3 LOAD F4 GOTO F5 FIND F6 NEXT F7 DISK F10 RUN"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "AUTO\0DISK\0FASTBAS.TOS\0FASTBAS.PRG\0LOADBANK\0LOADMAP\0MUSIC\0REM\0FBDISKFBDISK.ID"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NUSYNTAX ERROR\0MISSING CLOSING QUOTE\0MISSING (\0MISSING )\0MISSING"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "*FASTBASIC ST - EDITOR KEYS\0 CURSOR KEYS MOVE   SHIFT+UP"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NUFASTBASIC ST NEEDS ABOUT 1MB RAM."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DISK ERROR - IS THE DISK FULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SAVED.\0 LOADED.\0 DISK ERROR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "*.BAS"
+    CaseSensitive: false

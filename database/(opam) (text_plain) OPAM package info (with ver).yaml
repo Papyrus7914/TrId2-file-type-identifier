@@ -1,0 +1,24 @@
+Name: OPAM package info (with ver)
+Description: OCaml Package Manager.
+URL: "https://opam.ocaml.org/about.html"
+FileNameExtensions: ["opam"]
+MimeType: text/plain
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "version: \""
+    CaseSensitive: true
+  - Pos: 11
+    AsciiString: "."
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "OPAM-VERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BUG-REPORTS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MAINTAINER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BUILD"
+    CaseSensitive: false

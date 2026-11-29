@@ -1,0 +1,47 @@
+Name: Clarion PRUN v2.0 Dump
+URL: "https://en.wikipedia.org/wiki/Clarion_(programming_language)"
+FileNameExtensions: ["dmp"]
+MimeType: text/plain
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "PRUN Version 2.0 Release "
+    CaseSensitive: true
+  - Pos: 29
+    AsciiString: " "
+    CaseSensitive: true
+  - Pos: 32
+    AsciiString: "/"
+    CaseSensitive: true
+  - Pos: 35
+    AsciiString: "/"
+    CaseSensitive: true
+  - Pos: 38
+    AsciiString: " "
+    CaseSensitive: true
+  - Pos: 41
+    AsciiString: ":"
+    CaseSensitive: true
+  - Pos: 44
+    AsciiString: " "
+    CaseSensitive: true
+  - Pos: 46
+    AsciiString: "M\r\n"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "PRUN VERSION 2.0 RELEASE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "-------------------"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PC-AT 80"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PROGRAM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MODULE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CODE"
+    CaseSensitive: false

@@ -1,0 +1,32 @@
+Name: Syberia II save game
+URL: "https://www.mobygames.com/game/12892/syberia-ii/"
+FileNameExtensions: ["sav"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "\x11'\0\0"
+    CaseSensitive: true
+  - Pos: 6
+    AsciiString: "\0\0"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "G2_USELESSTRIGGERS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "G5_HORLOGEVALUE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "G2_BUTYELLOW"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "G2_FREQRED"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "G2_SWITCH2"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "G4_PUZZKEY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "G_GAMEINIT"
+    CaseSensitive: false

@@ -1,0 +1,17 @@
+Name: GrafTool Display File
+Description: DOS scientific graphing program by 3D-Visual.
+FileNameExtensions: ["dcf"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "\0\0\0\0\0\0\b@"
+    CaseSensitive: true
+  - Pos: 11
+    AsciiString: " "
+    CaseSensitive: true
+  - Pos: 15
+    AsciiString: " "
+    CaseSensitive: true
+  - Pos: 18
+    AsciiString: ", "
+    CaseSensitive: true

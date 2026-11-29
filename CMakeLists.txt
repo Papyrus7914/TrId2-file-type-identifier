@@ -49,7 +49,7 @@ FetchContent_MakeAvailable(json)
 
 FetchContent_Declare(simdjson
                      GIT_REPOSITORY https://github.com/simdjson/simdjson.git
-                     GIT_TAG v5.2.0
+                     GIT_TAG v5.3.0
                      GIT_SHALLOW TRUE
                      EXCLUDE_FROM_ALL
                      SYSTEM)

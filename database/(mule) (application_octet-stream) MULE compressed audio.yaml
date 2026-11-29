@@ -1,0 +1,20 @@
+Name: MULE compressed audio
+URL: "https://github.com/berettavexee/mule-audio"
+FileNameExtensions: ["mule"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "OggS\0\x02\0\0\0\0\0\0\0\0ELUM\0\0\0\0\\\x88b%\x01\x16MULEHead"
+    CaseSensitive: true
+  - Pos: 79
+    AsciiString: "MULETags"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "MULEHEAD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MULETAGS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ELUM"
+    CaseSensitive: false

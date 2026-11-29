@@ -1,0 +1,38 @@
+Name: Tegel's Mercenaries Mission
+URL: "https://www.mobygames.com/game/11769/tegels-mercenaries/"
+FileNameExtensions: ["mis"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 8
+    AsciiString: "\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"
+    CaseSensitive: true
+  - Pos: 40
+    AsciiString: ".mtx\0"
+    CaseSensitive: true
+  - Pos: 255
+    #                                f     r     e     e
+    Bytes: [0xFF, 0xFF, 0xFF, 0xFF, 0x66, 0x72, 0x65, 0x65]
+  - Pos: 285
+    #                                f     r     e     e
+    Bytes: [0xFF, 0xFF, 0xFF, 0xFF, 0x66, 0x72, 0x65, 0x65]
+  - Pos: any
+    AsciiString: "SQUAD DROP"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SQUAD EXIT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "-RIFLE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "EMPTY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".ESC"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".MTX"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FREE"
+    CaseSensitive: false

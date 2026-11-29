@@ -1,0 +1,10 @@
+Name: Tandyvision video
+URL: "https://wiki.multimedia.cx/index.php/Tandyvision_video"
+FileNameExtensions: ["vid"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    #        V
+    Bytes: [0x56, 0xAA]
+  - Pos: 6
+    Bytes: [0x04]

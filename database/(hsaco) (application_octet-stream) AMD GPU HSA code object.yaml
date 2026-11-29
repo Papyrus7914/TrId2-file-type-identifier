@@ -1,0 +1,105 @@
+Name: AMD GPU HSA code object
+Description: ELF64 shared object holding AMD GPU machine code, loaded by the HIP/ROCm runtime.
+URL: "https://llvm.org/docs/AMDGPUUsage.html"
+FileNameExtensions: ["hsaco"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    #              E     L     F
+    Bytes: [0x7F, 0x45, 0x4C, 0x46, 0x02, 0x01, 0x01]
+  - Pos: 9
+    AsciiString: "\0\0\0\0\0\0\0\x03\0\xE0\0\x01\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: ".PRIVATE_SEGMENT_FIXED_SIZE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".GROUP_SEGMENT_FIXED_SIZE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".MAX_FLAT_WORKGROUP_SIZE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".KERNARG_SEGMENT_ALIGN"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "AMDGCN-AMD-AMDHSA--GFX"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".KERNARG_SEGMENT_SIZE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".WAVEFRONT_SIZE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".ADDRESS_SPACE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "AMDHSA.KERNELS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "AMDHSA.VERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "AMDHSA.TARGET"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "GLOBAL_BUFFER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".SGPR_COUNT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".SHSTRTAB\0."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".VALUE_KIND"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".VGPR_COUNT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".DYNAMIC\0."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".DYNSTR\0."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".DYNSYM\0."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".RODATA\0."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".SYMTAB\0."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".NOTE\0."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".OFFSET"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".STRTAB"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".SYMBOL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".TEXT\0."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "AMDGPU"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".ARGS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".HASH"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".NAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".SIZE"
+    CaseSensitive: false

@@ -1,0 +1,38 @@
+Name: Celestial Impact 3D mesh
+URL: "https://www.celestialimpact.com/"
+FileNameExtensions: ["lo3"]
+MimeType: text/plain
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "lo3_magic LO3M\r\nlo3_version 1\r\n\r\nlw_path \""
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "VERTEX_NUM_WEIGHTS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MATERIAL_VERTEXES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LW_SMOOTHANGLE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MATERIAL_NAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MATERIAL_TRIS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NUM_MATERIALS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NUM_VERTEXES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VERTEX_XYZ"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VERTEX_ST"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NUM_TRIS"
+    CaseSensitive: false

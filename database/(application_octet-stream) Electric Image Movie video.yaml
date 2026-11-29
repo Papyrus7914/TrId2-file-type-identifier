@@ -1,0 +1,39 @@
+Name: Electric Image Movie video
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "\0"
+    CaseSensitive: true
+  - Pos: 65
+    AsciiString: "EIDIEIAD"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "FRAMES 0 TO"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "EIDIEIAD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "0PHONG"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CAMERA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MOVIE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MIN."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SEC."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "STMP"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TIME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VERS"
+    CaseSensitive: false

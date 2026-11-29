@@ -1,0 +1,32 @@
+Name: MAGIX PlayR Mix-File
+URL: "https://en.wikipedia.org/wiki/Magix"
+FileNameExtensions: ["plr"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "RIFF"
+    CaseSensitive: true
+  - Pos: 8
+    AsciiString: "MAKEPROJ\x04\0\0\0"
+    CaseSensitive: true
+  - Pos: 24
+    AsciiString: "LIST"
+    CaseSensitive: true
+  - Pos: 32
+    AsciiString: "MXFIFMFI"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "MAKEPROJ"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MXFIFMFI"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".PLR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LIST"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MXFM"
+    CaseSensitive: false

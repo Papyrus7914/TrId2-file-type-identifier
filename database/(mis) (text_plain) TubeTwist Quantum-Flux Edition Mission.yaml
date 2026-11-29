@@ -1,0 +1,38 @@
+Name: "TubeTwist: Quantum-Flux Edition Mission"
+URL: "https://www.mobygames.com/game/27475/tubetwist-quantum-flux-edition/"
+FileNameExtensions: ["mis"]
+MimeType: text/plain
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "//--- OBJECT WRITE BEGIN ---\r"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "NEW SCRIPTOBJECT(MISSIONINFO) {"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NEW MISSIONAREA(MISSIONAREA) {"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NEW SIMGROUP(MISSIONGROUP) {"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "--- OBJECT WRITE END ---"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FLIGHTCEILINGRANGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CTF_SCORELIMIT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LEVELNUM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CDTRACK"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LOCKED"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NAME"
+    CaseSensitive: false

@@ -1,0 +1,19 @@
+Name: StarSiege Recording
+URL: "https://www.mobygames.com/game/364/starsiege/"
+FileNameExtensions: ["rec"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "\x01\b\0\0\0\b\0\0\x01\x01\nV 000."
+    CaseSensitive: true
+  - Pos: 20
+    AsciiString: "r"
+    CaseSensitive: true
+  - Pos: 29
+    Bytes: [0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE, 0xFE]
+  - Pos: any
+    AsciiString: "RHERCJ"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "V 000."
+    CaseSensitive: false
