@@ -1,6 +1,6 @@
 Name: My CEWE Photobook project
 Description: AKA Mein CEWE Fotobuch.
-URL: "http://www.cewe-photobook.co.uk/"
+URL: "https://www.cewe.co.uk/photo-books.html"
 FileNameExtensions: ["mcf"]
 MimeType: application/octet-stream
 DetectionPatterns:
@@ -59,9 +59,6 @@ DetectionPatterns:
     AsciiString: "_MCF-DATEIEN"
     CaseSensitive: false
   - Pos: any
-    AsciiString: "COLORBORDER"
-    CaseSensitive: false
-  - Pos: any
     AsciiString: "FONT-FAMILY"
     CaseSensitive: false
   - Pos: any
@@ -75,9 +72,6 @@ DetectionPatterns:
     CaseSensitive: false
   - Pos: any
     AsciiString: "PRODUCTNAME"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "PRODUCTTYPE"
     CaseSensitive: false
   - Pos: any
     AsciiString: "SHADOWANGLE"
@@ -99,9 +93,6 @@ DetectionPatterns:
     CaseSensitive: false
   - Pos: any
     AsciiString: "REC-HTML40"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "SIZEBORDER"
     CaseSensitive: false
   - Pos: any
     AsciiString: "SPAN STYLE"
@@ -179,6 +170,9 @@ DetectionPatterns:
     AsciiString: "BILDER"
     CaseSensitive: false
   - Pos: any
+    AsciiString: "BORDER"
+    CaseSensitive: false
+  - Pos: any
     AsciiString: "CENTER"
     CaseSensitive: false
   - Pos: any
@@ -197,6 +191,9 @@ DetectionPatterns:
     AsciiString: "ALPHA"
     CaseSensitive: false
   - Pos: any
+    AsciiString: "COLOR"
+    CaseSensitive: false
+  - Pos: any
     AsciiString: "EMPTY"
     CaseSensitive: false
   - Pos: any
@@ -206,13 +203,7 @@ DetectionPatterns:
     AsciiString: "SCALE"
     CaseSensitive: false
   - Pos: any
-    AsciiString: "THEME"
-    CaseSensitive: false
-  - Pos: any
     AsciiString: ".JPG"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "GRID"
     CaseSensitive: false
   - Pos: any
     AsciiString: "HEAD"

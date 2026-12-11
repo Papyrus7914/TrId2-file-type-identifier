@@ -1,0 +1,14 @@
+Name: Symantec QandA Index
+URL: "http://en.wikipedia.org/wiki/Q%26A_(software)"
+FileNameExtensions: ["idx"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 14
+    AsciiString: "SYMANTEC INC.\x1A"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "SYMANTEC INC."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".IDX"
+    CaseSensitive: false

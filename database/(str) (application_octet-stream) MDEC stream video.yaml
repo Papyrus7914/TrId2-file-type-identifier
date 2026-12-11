@@ -1,0 +1,7 @@
+Name: MDEC stream video
+FileNameExtensions: ["str"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    #        `
+    Bytes: [0x60, 0x01, 0x01, 0x80, 0x00, 0x00]

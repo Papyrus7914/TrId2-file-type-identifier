@@ -1,0 +1,10 @@
+Name: Xbox 360 saved game (generic)
+URL: "https://en.wikipedia.org/wiki/Xbox_360"
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "CON \x01\xA8"
+    CaseSensitive: true
+  - Pos: 836
+    AsciiString: "\0\0\0\x01"
+    CaseSensitive: true

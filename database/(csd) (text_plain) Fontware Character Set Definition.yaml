@@ -1,0 +1,24 @@
+Name: Fontware Character Set Definition
+Description: Fonts conversion tool for DOS/Windows.
+URL: "https://en.wikipedia.org/wiki/Bitstream_Inc."
+FileNameExtensions: ["csd"]
+MimeType: text/plain
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "$CST\r\ncsd_label="
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "THIS CHARACTER SET HAS %D CHARACTERS."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CSDKEYLEVEL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MASTER_SET"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HELPTEXT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CHARSET"
+    CaseSensitive: false

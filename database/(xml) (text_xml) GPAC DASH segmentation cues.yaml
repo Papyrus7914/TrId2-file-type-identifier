@@ -1,0 +1,23 @@
+Name: GPAC DASH segmentation cues
+URL: "https://wiki.gpac.io/Filters/dasher/#cue-driven-segmentation"
+FileNameExtensions: ["xml"]
+MimeType: text/xml
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "<"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "DASHCUES XMLNS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "STREAM ID"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SCHEMA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "2018"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "GPAC"
+    CaseSensitive: false

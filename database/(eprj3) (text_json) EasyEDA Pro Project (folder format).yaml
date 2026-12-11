@@ -1,0 +1,17 @@
+Name: EasyEDA Pro Project (folder format)
+URL: "https://pro.easyeda.com/"
+FileNameExtensions: ["eprj3"]
+MimeType: text/json
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "{\n  \"name\": \""
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "BOARDS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FOLDER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FORMAT"
+    CaseSensitive: false

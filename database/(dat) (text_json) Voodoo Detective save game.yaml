@@ -1,0 +1,17 @@
+Name: Voodoo Detective save game
+URL: "https://www.mobygames.com/game/184480/voodoo-detective/"
+FileNameExtensions: ["dat"]
+MimeType: text/json
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "{\"m_version\":0,\"m_sceneName\":\""
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "VOODOO DETECTIVE DIALOGUE MANAGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VOODOO DETECTIVEPOSITIONSAVER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VOODOO_DETECTIVE"
+    CaseSensitive: false

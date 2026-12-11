@@ -1,0 +1,26 @@
+Name: "Zanzarah: The Hidden Portal"
+URL: "https://www.mobygames.com/game/7120/zanzarah-the-hidden-portal/"
+FileNameExtensions: ["dat"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "\b\0\0\0Funatics\x01\0\0\0"
+    CaseSensitive: true
+  - Pos: 34
+    AsciiString: "-"
+    CaseSensitive: true
+  - Pos: 37
+    AsciiString: "-"
+    CaseSensitive: true
+  - Pos: 48
+    AsciiString: ":"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "FUNATICS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "WORGOT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "GREM"
+    CaseSensitive: false

@@ -1,0 +1,32 @@
+Name: Nemetschek NemSLock license (Allplan)
+URL: "https://en.wikipedia.org/wiki/Nemetschek"
+FileNameExtensions: ["nslock"]
+MimeType: text/plain
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "#_NEMSLOCK_\r\n"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "WORKGROUP"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ALLCODE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ALLPLAN"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PACKET"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CDKEY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DATE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INFO"
+    CaseSensitive: false

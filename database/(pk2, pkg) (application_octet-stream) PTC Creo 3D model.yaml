@@ -1,0 +1,11 @@
+Name: PTC Creo 3D model
+URL: "https://en.wikipedia.org/wiki/PTC_Creo"
+FileNameExtensions: ["pk2", "pkg"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    #        P     K
+    Bytes: [0x50, 0x4B, 0x03, 0x04]
+  - Pos: 30
+    AsciiString: "0SD"
+    CaseSensitive: true

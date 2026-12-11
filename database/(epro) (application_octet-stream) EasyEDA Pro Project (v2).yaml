@@ -1,0 +1,47 @@
+Name: EasyEDA Pro Project (v2)
+URL: "https://pro.easyeda.com/"
+FileNameExtensions: ["epro"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    #        P     K
+    Bytes: [0x50, 0x4B, 0x03, 0x04]
+  - Pos: any
+    AsciiString: "PROJECT.JSON"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FOOTPRINT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INSTANCE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SYMBOL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".EFOO"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".EPCB"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".ESCH"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".ESYM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PANEL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SHEET"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BLOB"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FONT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "POUR"
+    CaseSensitive: false

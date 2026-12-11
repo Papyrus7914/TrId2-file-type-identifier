@@ -1,0 +1,14 @@
+Name: Ogg VP8 video
+URL: "https://en.wikipedia.org/wiki/VP8"
+FileNameExtensions: ["ogv", "ogg"]
+MimeType: video/ogg
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "OggS"
+    CaseSensitive: true
+  - Pos: 26
+    AsciiString: "\x01\x1AOVP80"
+    CaseSensitive: true
+  - Pos: 54
+    AsciiString: "OggS"
+    CaseSensitive: true

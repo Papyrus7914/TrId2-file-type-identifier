@@ -1,0 +1,11 @@
+Name: ArcSoft TotalMedia Theme
+URL: "https://en.wikipedia.org/wiki/ArcSoft"
+FileNameExtensions: ["dmt"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "(\x04\0\0ASMT"
+    CaseSensitive: true
+  - Pos: 1064
+    #                                            J     F     I     F
+    Bytes: [0xFF, 0xD8, 0xFF, 0xE0, 0x00, 0x10, 0x4A, 0x46, 0x49, 0x46, 0x00, 0x01, 0x01, 0x01, 0x00]

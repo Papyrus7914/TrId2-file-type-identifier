@@ -4,5 +4,23 @@ FileNameExtensions: ["kicad_sch"]
 MimeType: text/plain
 DetectionPatterns:
   - Pos: 0
-    AsciiString: "(kicad_sch (version "
+    AsciiString: "(kicad_sch"
     CaseSensitive: true
+  - Pos: any
+    AsciiString: "(LIB_SYMBOLS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(GENERATOR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(VERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "EESCHEMA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(PAPER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(UUID"
+    CaseSensitive: false

@@ -1,0 +1,38 @@
+Name: Veranda Colour Paint image
+URL: "https://veranda-x16.github.io/"
+FileNameExtensions: ["cvt"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "\x83\0\0"
+    CaseSensitive: true
+  - Pos: 30
+    AsciiString: "PRG formatted GEOS file V1.0"
+    CaseSensitive: true
+  - Pos: 329
+    AsciiString: "PaintColour V1.0"
+    CaseSensitive: true
+  - Pos: 349
+    AsciiString: "Veranda"
+    CaseSensitive: true
+  - Pos: 369
+    AsciiString: "ColourPaint V1.0"
+    CaseSensitive: true
+  - Pos: 412
+    AsciiString: "A colour picture from Colour Paint."
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "A COLOUR PICTURE FROM COLOUR PAINT."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PRG FORMATTED GEOS FILE V1.0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COLOURPAINT V1.0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PAINTCOLOUR V1.0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VERANDA"
+    CaseSensitive: false

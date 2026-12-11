@@ -1,0 +1,29 @@
+Name: Veranda Write document
+URL: "https://veranda-x16.github.io/"
+FileNameExtensions: ["cwr"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "CWRD\x01\x06\0\0INFO"
+    CaseSensitive: true
+  - Pos: 24
+    AsciiString: "FONT"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "FONT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INFO"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PAGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PARA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "STYL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TEXT"
+    CaseSensitive: false

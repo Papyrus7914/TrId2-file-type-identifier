@@ -1,0 +1,14 @@
+Name: The Sacred Rings save game
+URL: "https://www.mobygames.com/game/27300/the-sacred-rings/"
+FileNameExtensions: ["nmo"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "Nemo Fi\0"
+    CaseSensitive: true
+  - Pos: 12
+    #              ␠           \a
+    Bytes: [0x04, 0x20, 0x05, 0x07]
+  - Pos: 64
+    AsciiString: "x^"
+    CaseSensitive: true

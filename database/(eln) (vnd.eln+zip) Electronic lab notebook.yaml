@@ -1,0 +1,11 @@
+Name: Electronic lab notebook
+URL: "https://github.com/TheELNConsortium/TheELNFileFormat"
+FileNameExtensions: ["eln"]
+MimeType: vnd.eln+zip
+DetectionPatterns:
+  - Pos: 0
+    #        P     K
+    Bytes: [0x50, 0x4B, 0x03, 0x04]
+  - Pos: any
+    AsciiString: "RO-CRATE-METADATA.JSON"
+    CaseSensitive: false

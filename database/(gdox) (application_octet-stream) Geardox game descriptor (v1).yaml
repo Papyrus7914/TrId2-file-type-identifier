@@ -1,0 +1,12 @@
+Name: Geardox game descriptor (v1)
+Description: "Filename: layout"
+URL: "https://github.com/drhelius/Geardox"
+FileNameExtensions: ["gdox"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "[geardox]\nversion = 1\n\n[game]\nname = "
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "FOLDER"
+    CaseSensitive: false

@@ -1,0 +1,14 @@
+Name: Hotshot Graphics screen capture
+Description: DOS screen capture utility by SymSoft.
+FileNameExtensions: ["hsg", "scr"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "juliusb\0"
+    CaseSensitive: true
+  - Pos: 99
+    AsciiString: "C2BNNN"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "C2BNNN"
+    CaseSensitive: false

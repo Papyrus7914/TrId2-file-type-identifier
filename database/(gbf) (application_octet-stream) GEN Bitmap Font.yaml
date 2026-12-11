@@ -1,0 +1,29 @@
+Name: GEN Bitmap Font
+Description: Font format by UBI Soft Entertainment.
+FileNameExtensions: ["gbf"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "RIFF"
+    CaseSensitive: true
+  - Pos: 8
+    AsciiString: "FONThead"
+    CaseSensitive: true
+  - Pos: 148
+    AsciiString: "woar"
+    CaseSensitive: true
+  - Pos: 1686
+    AsciiString: "abc "
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "FONTHEAD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UBI SOFT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BITM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "WOAR"
+    CaseSensitive: false

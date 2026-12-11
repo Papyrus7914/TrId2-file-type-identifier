@@ -1,0 +1,17 @@
+Name: InfoPal Printer Driver
+URL: "http://web.archive.org/web/19991004212045/http://underworld.fortunecity.com:80/defender/855/index.html"
+FileNameExtensions: ["pdr"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: ";InfoPal (tm)"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "DRIVER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FIELD("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NL()"
+    CaseSensitive: false

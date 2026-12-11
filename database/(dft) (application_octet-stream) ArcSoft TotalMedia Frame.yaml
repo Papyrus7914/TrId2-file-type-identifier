@@ -1,0 +1,10 @@
+Name: ArcSoft TotalMedia Frame
+URL: "https://en.wikipedia.org/wiki/ArcSoft"
+FileNameExtensions: ["dft"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "\x10\x04\0\0ASFT"
+    CaseSensitive: true
+  - Pos: 1040
+    Bytes: [0xCD, 0xCD, 0xCD, 0xCD]

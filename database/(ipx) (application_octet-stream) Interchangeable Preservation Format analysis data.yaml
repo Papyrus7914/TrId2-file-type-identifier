@@ -1,0 +1,14 @@
+Name: Interchangeable Preservation Format analysis data
+URL: "https://www.kryoflux.com/download/ipf_documentation_v1.6.pdf"
+FileNameExtensions: ["ipx"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "CAPS\0\0\0\f\x1C\xD5s\xBAINFO\0\0\0`"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "CTEI"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CTEX"
+    CaseSensitive: false

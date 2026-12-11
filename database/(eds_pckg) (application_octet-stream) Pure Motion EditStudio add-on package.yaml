@@ -1,0 +1,14 @@
+Name: Pure Motion EditStudio add-on package
+URL: "https://fileformats.archiveteam.org/wiki/EditStudio"
+FileNameExtensions: ["eds_pckg"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    #        P     K
+    Bytes: [0x50, 0x4B, 0x03, 0x04]
+  - Pos: 30
+    AsciiString: "InstallDescription.txt"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "INSTALLDESCRIPTION.TXT"
+    CaseSensitive: false

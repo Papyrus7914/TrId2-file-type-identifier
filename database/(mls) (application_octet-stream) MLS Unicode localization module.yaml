@@ -1,0 +1,19 @@
+Name: MLS Unicode localization module
+FileNameExtensions: ["mls"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "MLSW"
+    CaseSensitive: true
+  - Pos: 5
+    AsciiString: "\0"
+    CaseSensitive: true
+  - Pos: 7
+    AsciiString: "\0"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "BUILT BY MLS COMPILER V"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MLS MODULE. UNICODE VERSION."
+    CaseSensitive: false

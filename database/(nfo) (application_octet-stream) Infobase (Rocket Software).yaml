@@ -4,7 +4,10 @@ FileNameExtensions: ["nfo"]
 MimeType: application/octet-stream
 DetectionPatterns:
   - Pos: 0
-    AsciiString: "Copyright (c) 2012, Rocket Software, Inc. Infobase "
+    AsciiString: "Copyright (c) "
+    CaseSensitive: true
+  - Pos: 18
+    AsciiString: ", Rocket Software, Inc. Infobase "
     CaseSensitive: true
   - Pos: any
     AsciiString: "ROCKET SOFTWARE"

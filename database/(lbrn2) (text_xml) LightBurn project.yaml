@@ -1,0 +1,50 @@
+Name: LightBurn project
+URL: "https://lightburnsoftware.com/products/lightburn-core"
+FileNameExtensions: ["lbrn2"]
+MimeType: text/xml
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "LIGHTBURNPROJECT APPVERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NOTES SHOWONLOAD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CUTSETTING TYPE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MATERIALHEIGHT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MAXPOWER VALUE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FORMATVERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEX VALUE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SPEED VALUE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NAME VALUE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "OPTIMIZE_C"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MIRRORX"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MIRRORY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "N VALUE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UIPREFS"
+    CaseSensitive: false

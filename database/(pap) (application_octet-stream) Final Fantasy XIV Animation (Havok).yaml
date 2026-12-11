@@ -1,0 +1,362 @@
+Name: Final Fantasy XIV Animation (Havok)
+Description: Animation container used by FFXIV. Wraps a Havok 2014 tagfile.
+FileNameExtensions: ["pap"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "pap \x01\0\x02\0\x01\0"
+    CaseSensitive: true
+  - Pos: 12
+    AsciiString: "\0\0\x1A\0\0\0B\0\0\0"
+    CaseSensitive: true
+  - Pos: 25
+    AsciiString: "\0cbem_"
+    CaseSensitive: true
+  - Pos: 43
+    AsciiString: "\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\x1E\r\xB0\xCA\xCE\xFA\x11\xD0\x02\n\x1Chk_2014."
+    CaseSensitive: true
+  - Pos: 86
+    AsciiString: "."
+    CaseSensitive: true
+  - Pos: 88
+    AsciiString: "-r1\x15\0\x01\0\x14\0\x04(hkRootLevelContainer"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "6TRANSFORMTRACKTOBONEINDICES$8FLOATTRACKTOFLOATSLOTINDICES$ PARTITIONINDICES$"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "2HKAANIMATEDREFERENCEFRAME ANNOTATIONTRACKS2$HKAANNOTATIONTRACK"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MAPPINGS2*HKAMESHBINDINGMAPPING4BONEFROMSKINMESHTRANSFORMS."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ANNOTATIONS28HKAANNOTATIONTRACKANNOTATION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COMPONENTMAP24HKXVERTEXANIMATIONUSAGEMAP"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LOCALFRAMES26HKASKELETONLOCALFRAMEONBONE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VERTEXANIMATIONS0$HKXVERTEXANIMATION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKROOTLEVELCONTAINERNAMEDVARIANT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKXMESHSECTION USERCHANNELINFOS0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PARTITIONS2(HKASKELETONPARTITION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKXVERTEXDESCRIPTIONELEMENTDECL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "STAGES2.HKXMATERIALTEXTURESTAGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDICES32$ VERTEXBASEOFFSET"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "2HKXVERTEXBUFFERVERTEXDATA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".NUMBEROFTRANSFORMTRACKS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "*HKAANIMATIONCONTAINER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKMESHBONEINDEXMAPPING"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKXMESHUSERCHANNELINFO"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(HKROOTLEVELCONTAINER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(HKXVERTEXDESCRIPTION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(ORIGINALSKELETONNAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "$BONEFROMATTACHMENT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "$HKREFERENCEDOBJECT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "$HKXATTRIBUTEHOLDER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "$MEMSIZEANDREFCOUNT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "$SPECULARMULTIPLIER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COMPRESSEDANIMATION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKAANIMATIONBINDING"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKXMATERIALPROPERTY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LINEARKEYFRAMEHINTS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NUMBEROFFLOATTRACKS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKABONEATTACHMENT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKXATTRIBUTEGROUP"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ATTRIBUTEGROUPS2"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SPECULAREXPONENT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "EXTRACTEDMOTION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LOCKTRANSLATION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "REFERENCEFLOATS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VERTEXINDEXMAP$"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BONEMATRIXMAP2"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKXINDEXBUFFER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NAMEDVARIANTS2"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PARENTINDICES$"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "STARTBONEINDEX"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UVMAPALGORITHM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BDFHJLNPRTVXZ"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "EMISSIVECOLOR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXBUFFERS0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "REFERENCEPOSE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SPECULARCOLOR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SUBMATERIALS0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TCOORDCHANNEL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "USEINDEXLOCAL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "USERCHANNELS0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UVMAPROTATION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "AMBIENTCOLOR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ATTACHMENTS0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DIFFUSECOLOR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKBASEOBJECT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKLOCALFRAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TRANSPARENCY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UINT16STRIDE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UINT32STRIDE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "USEINDEXORIG"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UVMAPOFFSETF"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VECTORSTRIDE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ATTRIBUTES2"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FLOATSLOTS4"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FLOATSTRIDE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NUMELEMENTS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PROPERTIES2"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UINT16DATA$"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UINT32DATA$"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UINT8STRIDE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UVMAPSCALEF"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VECTORDATA$"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BYTEOFFSET"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BYTESTRIDE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FLOATDATA$"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDICES16$"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SKELETONS0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BINDINGS0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BLENDHINT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CHANNELID"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CLASSNAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "EXTRADATA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FRAMETYPE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXTYPE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SECTIONS0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TRACKNAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UINT8DATA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "USAGEHINT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DURATION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HKXMESHK"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HK_2014."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MAPPING$"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NUMBONES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NUMVERTS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "USERDATA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VERTDATA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BONES2"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DECLS2"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LENGTH"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SKINS0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_POSE0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CBEM_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VALUE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TIME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TMAC"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TMAL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TMDH"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TMLB"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TMTR"
+    CaseSensitive: false

@@ -1,0 +1,17 @@
+Name: Street Wizard map (v5.xx)
+Description: Win 3.x map software by Adept Computer Solutions.
+FileNameExtensions: ["sw"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    #        ,
+    Bytes: [0x2C, 0x01, 0x02]
+  - Pos: 147
+    AsciiString: "\0\0\0\0\0\0\0\0\0"
+    CaseSensitive: true
+  - Pos: 157
+    AsciiString: "IZARD\0"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "IZARD"
+    CaseSensitive: false

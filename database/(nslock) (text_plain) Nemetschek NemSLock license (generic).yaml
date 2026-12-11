@@ -1,0 +1,14 @@
+Name: Nemetschek NemSLock license (generic)
+URL: "https://en.wikipedia.org/wiki/Nemetschek"
+FileNameExtensions: ["nslock"]
+MimeType: text/plain
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "#_NEMSLOCK_\r\n"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "VERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INFO"
+    CaseSensitive: false

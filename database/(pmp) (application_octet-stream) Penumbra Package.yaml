@@ -1,0 +1,17 @@
+Name: Penumbra Package
+URL: "https://github.com/xivdev/Penumbra"
+FileNameExtensions: ["pmp"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    #        P     K
+    Bytes: [0x50, 0x4B, 0x03, 0x04]
+  - Pos: any
+    AsciiString: "META.JSON"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CHARA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "0001"
+    CaseSensitive: false

@@ -1,0 +1,80 @@
+Name: TexTools ModPack (v2)
+URL: "https://github.com/xivdev/Penumbra"
+FileNameExtensions: ["ttmp2"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    #        P     K
+    Bytes: [0x50, 0x4B, 0x03, 0x04]
+  - Pos: 30
+    AsciiString: "TTMPL.mpl"
+    CaseSensitive: true
+  - Pos: 94
+    AsciiString: "\x01{\"MinimumFrameworkVersion\":\"1.3.0.0\",\"TTMPVersion\":\""
+    CaseSensitive: true
+  - Pos: 148
+    AsciiString: "."
+    CaseSensitive: true
+  - Pos: 151
+    AsciiString: "\",\"Name\":\""
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "MINIMUMFRAMEWORKVERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SIMPLEMODSLIST"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MODPACKENTRY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MODPACKPAGES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DESCRIPTION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TTMPVERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ISDEFAULT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MODOFFSET"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TTMPD.MPD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TTMPL.MPL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CATEGORY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FULLPATH"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "1.3.0.0"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DATFILE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MODSIZE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "AUTHOR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CHARA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TEXT"
+    CaseSensitive: false

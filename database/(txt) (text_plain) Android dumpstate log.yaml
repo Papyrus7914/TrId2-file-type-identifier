@@ -1,0 +1,41 @@
+Name: Android dumpstate log
+URL: "https://android.googlesource.com/platform/frameworks/native/+/main/cmds/dumpstate/"
+FileNameExtensions: ["txt"]
+MimeType: text/plain
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "Module metadata package name: com.google."
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "NO SUCH FILE OR DIRECTORY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DUMPSYS CRITICAL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "*** COMMAND"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DURATION OF"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".ANDROID."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "EXIT CODE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FAILED"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "RADIO"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "STATS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".MOD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "READ"
+    CaseSensitive: false

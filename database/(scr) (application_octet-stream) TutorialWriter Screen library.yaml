@@ -1,0 +1,14 @@
+Name: TutorialWriter Screen library
+Description: DOS authoring tool by Intelligent Educational Software.
+FileNameExtensions: ["scr"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "\x03SCR"
+    CaseSensitive: true
+  - Pos: 24
+    AsciiString: "\r"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: ".SCR"
+    CaseSensitive: false

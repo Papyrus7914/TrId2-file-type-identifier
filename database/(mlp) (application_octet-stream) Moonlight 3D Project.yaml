@@ -1,0 +1,11 @@
+Name: Moonlight 3D Project
+Description: Open Source 3D suite by Stephane C. F. Reebs.
+FileNameExtensions: ["mlp"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "_M%\xE3\0"
+    CaseSensitive: true
+  - Pos: 28
+    #        x
+    Bytes: [0x78, 0x9C, 0xEC]

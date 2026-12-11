@@ -1,0 +1,24 @@
+Name: EditV Help
+Description: DOS Text file Editor using Borland Turbo Vision, by J.R. Ferguson.
+URL: "https://web.archive.org/web/20090211172548/http://www.xs4all.nl/~ferguson/dosedit.html"
+FileNameExtensions: ["hlp"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "BFHC"
+    CaseSensitive: true
+  - Pos: 15
+    AsciiString: "EditV v"
+    CaseSensitive: true
+  - Pos: 23
+    AsciiString: "."
+    CaseSensitive: true
+  - Pos: 25
+    AsciiString: " - Help"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "EDITV"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HELP"
+    CaseSensitive: false

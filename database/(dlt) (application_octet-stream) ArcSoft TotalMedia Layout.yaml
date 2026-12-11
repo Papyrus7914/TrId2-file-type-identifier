@@ -1,0 +1,10 @@
+Name: ArcSoft TotalMedia Layout
+URL: "https://en.wikipedia.org/wiki/ArcSoft"
+FileNameExtensions: ["dlt"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "\x10\x04\0\0ASLT"
+    CaseSensitive: true
+  - Pos: 1065
+    Bytes: [0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0xFF, 0xFF, 0xFF, 0xFF, 0xCD, 0xCD, 0xCD, 0xCD]

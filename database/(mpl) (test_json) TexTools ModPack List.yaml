@@ -1,0 +1,102 @@
+Name: TexTools ModPack List
+Description: Manifest (TTMPL.mpl) inside TexTools .ttmp2 modpacks; describes mods and wizard options.
+URL: "https://github.com/TexTools/FFXIV_TexTools_UI"
+FileNameExtensions: ["mpl"]
+MimeType: test/json
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "{\"MinimumFrameworkVersion\":\"1.3.0.0\",\"TTMPVersion\":\""
+    CaseSensitive: true
+  - Pos: 53
+    AsciiString: "."
+    CaseSensitive: true
+  - Pos: 55
+    AsciiString: "w\",\"Name\":\""
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "MINIMUMFRAMEWORKVERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SIMPLEMODSLIST"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SELECTIONTYPE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MODPACKENTRY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MODPACKPAGES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DESCRIPTION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TTMPVERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "OPTIONLIST"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "GROUPNAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "IMAGEPATH"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ISCHECKED"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ISDEFAULT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MODGROUPS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MODOFFSET"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MODSJSONS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PAGEINDEX"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CATEGORY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FULLPATH"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MATERIAL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DATFILE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MODSIZE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TEXTURE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "AUTHOR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SINGLE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".MTRL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CHARA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NULL}"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".TEX"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "V000"
+    CaseSensitive: false

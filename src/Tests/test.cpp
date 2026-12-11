@@ -149,7 +149,7 @@ TEST_CASE("test data sample files produce strict candidates") {
   const std::vector<ExpectedSample> expectedSamples{
       {"images/background.jpg", {{"JFIF JPEG bitmap", 57.161217}, {"JPEG bitmap", 42.838783}}},
       {"app-image/icon.png", {{"Portable Network Graphics", 100.0}}},
-      {"images/atop.gif", {{"GIF89a bitmap", 66.666667}, {"GIF bitmap (generic)", 33.333333}}},
+      {"images/atop.gif", {{"GIF89a bitmap", 100.0}}},
       {"images/ImageMagick.ico", {{"Windows Icon", 50.006245}, {"Windows Icon (even big)", 49.993755}}},
       {"PerlMagick/t/tiff/input_16_matte.tiff", {{"Tagged Image File Format Bitmap (little endian)", 100.0}}},
       {"PerlMagick/t/input.pcx", {{"PCX bitmap (v3.0)", 100.0}}},

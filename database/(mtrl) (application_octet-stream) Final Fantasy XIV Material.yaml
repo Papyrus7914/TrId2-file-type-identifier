@@ -1,0 +1,22 @@
+Name: Final Fantasy XIV Material
+URL: "https://github.com/xivdev/Penumbra"
+FileNameExtensions: ["mtrl"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    Bytes: [0x00, 0x00, 0x03, 0x01]
+  - Pos: 14
+    AsciiString: "\x01\x04\0\0\0\0"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: ".TEX\0CHARA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".TEX\0MAP1"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COLORSET1"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".SHPK"
+    CaseSensitive: false

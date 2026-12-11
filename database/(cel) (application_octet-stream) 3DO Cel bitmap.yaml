@@ -1,0 +1,14 @@
+Name: 3DO Cel bitmap
+URL: "https://3dodev.com/documentation/file_formats/media/image/cel"
+FileNameExtensions: ["cel"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "CCB "
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "PDAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "XTRA"
+    CaseSensitive: false

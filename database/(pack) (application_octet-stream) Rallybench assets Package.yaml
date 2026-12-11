@@ -1,0 +1,32 @@
+Name: Rallybench assets Package
+URL: "https://rallybenchbymatthewabides.xyz/"
+FileNameExtensions: ["pack"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "VPK1"
+    CaseSensitive: true
+  - Pos: 8
+    AsciiString: "{\"meta\":{\""
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "RAWBYTES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ARRAYS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "OFFSET"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CODEC"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DTYPE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SHAPE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "META"
+    CaseSensitive: false

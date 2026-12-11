@@ -1,0 +1,71 @@
+Name: CRI Atom Craft User data (UTF-8)
+Description: https://game.criware.com/
+FileNameExtensions: ["atmcuser"]
+MimeType: text/xml
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "\xEF\xBB\xBF<?xml version=\"1.0\" encoding=\""
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "CRIMW.CRIATOMCRAFT.ACCORE.ACOOATMCUSERFILE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CRIMW.CRIATOMCRAFT.ACCORE.ACOOATMCUSERORCA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "-- COPYRIGHT (C) CRI MIDDLEWARE CO."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ORCATREES OBJECTTYPEEXPRESSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "-- ORCA XML FILE FORMAT --"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "-- END OF DOCUMENT --"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FILEFORMATVERSIONINFO"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BINARYENCODINGTYPE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ORCATREE ORCANAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ORCA ORCANAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FILEREVISION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FILEVERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "XML VERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(NO NAME)"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ENCODING"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ORCAPATH"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ORCATYPE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LTD. --"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TFOLDER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BASE64"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FULL"
+    CaseSensitive: false

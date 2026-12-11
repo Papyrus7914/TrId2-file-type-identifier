@@ -4,22 +4,13 @@ FileNameExtensions: ["kicad_pcb"]
 MimeType: text/plain
 DetectionPatterns:
   - Pos: 0
-    AsciiString: "(kicad_pcb (version "
+    AsciiString: "(kicad_pcb"
     CaseSensitive: true
   - Pos: any
     AsciiString: "(SUBTRACTMASKFROMSILK"
     CaseSensitive: false
   - Pos: any
     AsciiString: "(USEGERBEREXTENSIONS"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "(KICAD_PCB (VERSION"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "(PLOTINVISIBLETEXT"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "(HPGLPENDIAMETER"
     CaseSensitive: false
   - Pos: any
     AsciiString: "(OUTPUTDIRECTORY"
@@ -31,16 +22,7 @@ DetectionPatterns:
     AsciiString: "(SCALESELECTION"
     CaseSensitive: false
   - Pos: any
-    AsciiString: "(HPGLPENNUMBER"
-    CaseSensitive: false
-  - Pos: any
     AsciiString: "(PCBPLOTPARAMS"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "(PLOTREFERENCE"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "(HPGLPENSPEED"
     CaseSensitive: false
   - Pos: any
     AsciiString: "(OUTPUTFORMAT"
@@ -61,31 +43,22 @@ DetectionPatterns:
     AsciiString: "(PSNEGATIVE"
     CaseSensitive: false
   - Pos: any
-    AsciiString: "(VIASONMASK"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "(PLOTVALUE"
+    AsciiString: "(KICAD_PCB"
     CaseSensitive: false
   - Pos: any
     AsciiString: "(THICKNESS"
     CaseSensitive: false
   - Pos: any
-    AsciiString: "CLEARANCE"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "CMTS.USER"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "DWGS.USER"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "ECO1.USER"
-    CaseSensitive: false
-  - Pos: any
     AsciiString: "EDGE.CUTS"
     CaseSensitive: false
   - Pos: any
+    AsciiString: "REFERENCE"
+    CaseSensitive: false
+  - Pos: any
     AsciiString: "(GENERAL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(VERSION"
     CaseSensitive: false
   - Pos: any
     AsciiString: "DRAWINGS"
@@ -95,9 +68,6 @@ DetectionPatterns:
     CaseSensitive: false
   - Pos: any
     AsciiString: "B.SILKS"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "F.ADHES"
     CaseSensitive: false
   - Pos: any
     AsciiString: "F.PASTE"
@@ -115,19 +85,25 @@ DetectionPatterns:
     AsciiString: "F.MASK"
     CaseSensitive: false
   - Pos: any
+    AsciiString: "NUMBER"
+    CaseSensitive: false
+  - Pos: any
     AsciiString: "PADSON"
     CaseSensitive: false
   - Pos: any
     AsciiString: "PCBNEW"
     CaseSensitive: false
   - Pos: any
+    AsciiString: "S.USER"
+    CaseSensitive: false
+  - Pos: any
     AsciiString: "(MODE"
     CaseSensitive: false
   - Pos: any
-    AsciiString: "MENTS"
+    AsciiString: "USER)"
     CaseSensitive: false
   - Pos: any
-    AsciiString: "USER)"
+    AsciiString: "VALUE"
     CaseSensitive: false
   - Pos: any
     AsciiString: "_LINE"
@@ -142,14 +118,11 @@ DetectionPatterns:
     AsciiString: "(STA"
     CaseSensitive: false
   - Pos: any
-    AsciiString: "B.CU"
-    CaseSensitive: false
-  - Pos: any
-    AsciiString: "F.CU"
+    AsciiString: "(VIA"
     CaseSensitive: false
   - Pos: any
     AsciiString: "FONT"
     CaseSensitive: false
   - Pos: any
-    AsciiString: "_TO_"
+    AsciiString: "TEXT"
     CaseSensitive: false

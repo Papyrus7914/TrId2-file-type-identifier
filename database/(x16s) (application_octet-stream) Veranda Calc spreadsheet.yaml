@@ -1,0 +1,26 @@
+Name: Veranda Calc spreadsheet
+URL: "https://veranda-x16.github.io/"
+FileNameExtensions: ["x16s"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "X16S\x03\0\0\0META"
+    CaseSensitive: true
+  - Pos: 24
+    AsciiString: "SHNM"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "CELS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COLW"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SHNM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "STRS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "STYL"
+    CaseSensitive: false

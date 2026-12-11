@@ -1,0 +1,53 @@
+Name: Vector ASCII format (v3.0)
+Description: Windows vector drawing program by Oleg Kolbaskin.
+FileNameExtensions: ["mma"]
+MimeType: text/plain
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "VECTOR v3.0 ASCII format\r\n"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "---------------- POINT TYPES ----------------------------"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "-------------------- BLOCKS -----------------------------"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "-------------------- ENTITIES ---------------------------"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "-------------------- LAYERS -----------------------------"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "-------------------- LINETYPES --------------------------"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "-------------------- PAGE -------------------------------"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "-------------------- TEXT STYLES ------------------------"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "APERTURE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "GEOCOORD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PAGEPROP"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PENPROP"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COLORS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "WINDOW"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "GRID"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SNAP"
+    CaseSensitive: false

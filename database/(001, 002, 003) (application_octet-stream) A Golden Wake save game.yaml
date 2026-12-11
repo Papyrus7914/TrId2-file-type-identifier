@@ -1,0 +1,17 @@
+Name: A Golden Wake save game
+URL: "https://www.mobygames.com/game/71204/a-golden-wake/"
+FileNameExtensions: ["001", "002", "003"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "RGMH"
+    CaseSensitive: true
+  - Pos: 40
+    AsciiString: "A\0 \0G\0o\0l\0d\0e\0n\0 \0W\0a\0k\0e"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "A\0 \0G\0O\0L\0D\0E\0N\0 \0W\0A\0K\0E"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "A-GOLDEN-WAKE.EXE"
+    CaseSensitive: false

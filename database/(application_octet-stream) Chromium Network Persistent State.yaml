@@ -1,0 +1,16 @@
+Name: Chromium Network Persistent State
+URL: "https://en.wikipedia.org/wiki/Chromium_(web_browser)"
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "{\"net\":{\"http_server_properties\":{\""
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "SUPPORTS_SPDY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SERVERS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VERSION"
+    CaseSensitive: false

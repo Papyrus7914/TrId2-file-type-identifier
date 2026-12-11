@@ -1,0 +1,20 @@
+Name: Chronicle of Innsmouth save game
+URL: "https://www.mobygames.com/game/114804/chronicle-of-innsmouth/"
+FileNameExtensions: ["savegame"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "RGMH"
+    CaseSensitive: true
+  - Pos: 40
+    AsciiString: "C\0h\0r\0o\0n\0i\0c\0l\0e\0 \0o\0f\0 \0I\0n\0n\0s\0m\0o\0u\0t\0h"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "C\0H\0R\0O\0N\0I\0C\0L\0E\0 \0O\0F\0 \0I\0N\0N\0S\0M\0O\0U\0T\0H"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ADVENTURE GAME STUDIO SAVED GAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CHRONICLE OF INNSMOUTH"
+    CaseSensitive: false

@@ -1,0 +1,41 @@
+Name: EasyEDA Pro schematic settings
+URL: "https://pro.easyeda.com/"
+FileNameExtensions: ["ecfg"]
+MimeType: text/json
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "{\"type\":\"DOCHEAD\""
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "EDITVERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UPDATETIME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DOCHEAD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CLIENT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TICKET"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ZINDEX"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TITLE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "META"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "USER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UUID"
+    CaseSensitive: false

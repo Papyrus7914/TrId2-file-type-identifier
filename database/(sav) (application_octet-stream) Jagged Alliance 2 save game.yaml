@@ -1,0 +1,17 @@
+Name: Jagged Alliance 2 save game
+URL: "https://www.mobygames.com/game/356/jagged-alliance-2/"
+FileNameExtensions: ["sav"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 1
+    AsciiString: "\0\0\0Build 99."
+    CaseSensitive: true
+  - Pos: 15
+    AsciiString: "."
+    CaseSensitive: true
+  - Pos: 17
+    AsciiString: "9\0\0"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "BUILD 99."
+    CaseSensitive: false

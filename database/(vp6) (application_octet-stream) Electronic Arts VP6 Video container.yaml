@@ -1,0 +1,18 @@
+Name: Electronic Arts VP6 Video container
+Description: On2 TrueMotion VP6 stream in a EA custom container.
+URL: "https://wiki.multimedia.cx/index.php/On2_VP6"
+FileNameExtensions: ["vp6"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "MVhd"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "MV0F"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MV0K"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MVHD"
+    CaseSensitive: false

@@ -1,0 +1,39 @@
+Name: Anamnesis Pose (Final Fantasy XIV)
+Description: Skeleton pose (bone position/rotation/scale) saved by Anamnesis for FFXIV GPose.
+URL: "https://github.com/imchillin/Anamnesis"
+FileNameExtensions: ["pose"]
+MimeType: text/json
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "{\r\n  \"FileExtension\": \".pose\",\r\n  \""
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "FILEEXTENSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "POSITION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ROTATION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TYPENAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "N_HARA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "N_ROOT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".POSE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BONES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SCALE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_HAN"
+    CaseSensitive: false

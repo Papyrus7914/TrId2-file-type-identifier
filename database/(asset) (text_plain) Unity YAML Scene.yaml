@@ -4,5 +4,20 @@ FileNameExtensions: ["asset"]
 MimeType: text/plain
 DetectionPatterns:
   - Pos: 0
-    AsciiString: "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n--- !u!"
+    AsciiString: "%YAML 1.1"
     CaseSensitive: true
+  - Pos: 43
+    AsciiString: "-"
+    CaseSensitive: true
+  - Pos: 47
+    AsciiString: "!"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "UNITY3D.COM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "%TAG"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "2011"
+    CaseSensitive: false

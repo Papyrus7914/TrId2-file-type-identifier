@@ -1,0 +1,14 @@
+Name: XIGNCODE3 anti-cheat log (encrypted)
+URL: "https://wellbia.com/"
+FileNameExtensions: ["log"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "mLxz4\x01"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "CTNR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LXHC"
+    CaseSensitive: false

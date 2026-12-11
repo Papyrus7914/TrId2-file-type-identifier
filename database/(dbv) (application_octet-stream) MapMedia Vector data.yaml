@@ -1,0 +1,584 @@
+Name: MapMedia Vector data
+URL: "https://mytimezero.com/charts-catalog"
+FileNameExtensions: ["dbv"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "SQLite format 3"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "CREATE UNIQUE INDEX UPD_NAME_MX_UPDATE_INDEX ON MX_UPDATE("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE UNIQUE INDEX OBJ_CLASS_COLUMN_NAME_INDEX ON BRUT_S"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE UNIQUE INDEX L_MX_COVERAGE_INDEX ON MX_COVERAGE("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE UNIQUE INDEX FID_MX_CHART_INDEX ON MX_CHART("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE UNIQUE INDEX FID_MX_PLAN_INDEX ON MX_PLAN("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE UNIQUE INDEX OBJ_ID_CHART_FID_INDEX ON S"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE UNIQUE INDEX RCL_INDEX ON MX_RCL("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXOBJ_CLASS_COLUMN_NAME_INDEXBRUT_S"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXUPD_NAME_MX_UPDATE_INDEXMX_UPDATE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXL_MX_COVERAGE_INDEXMX_COVERAGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COLUMN_NAME VARCHAR COLLATE NOCASE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXSQLITE_AUTOINDEX_MX_COVERAGE_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXSQLITE_AUTOINDEX_MX_CATALOG_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FID INTEGER NOT NULL PRIMARY KEY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXSQLITE_AUTOINDEX_MX_UPDATE_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MANUFACTURER_ID INTEGER NOT NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "OBJ_CLASS VARCHAR COLLATE BINARY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXFID_MX_CHART_INDEXMX_CHART"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXCAT_NAME_INDEXMX_CATALOG"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXFID_MX_PLAN_INDEXMX_PLAN"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HEIGHT_DATUM_ID INTEGER NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXOBJ_ID_CHART_FID_INDEXS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXSQLITE_AUTOINDEX_FILES_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UPD_NAME VARCHAR PRIMARY KEY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEMX_COVERAGEMX_COVERAGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CHART_FID INTEGER NOT NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE TABLE MX_COVERAGE ("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "GEODETIC_DATUM_ID INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INTEGER  NULL PRIMARY KEY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SOUNDING_DATUM_ID INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEMX_CATALOGMX_CATALOG"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE TABLE MX_PLANAR ("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE TABLE MX_UPDATE ("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DISPLAY_PRIORITY TINYINT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXFILENAME_INDEXFILES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "L INT PRIMARY KEY UNIQUE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE TABLE MX_CHART ("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEMX_PLANARMX_PLANAR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEMX_UPDATEMX_UPDATE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE TABLE MX_PLAN ("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FORMAT_ID INT NOT NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HEIGHT_UNIT_ID INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXIDX_POI_FATHIDPOI"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CAT_CONNECTIONOPTIONS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CHART_TITLE NVARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE TABLE MX_RCL ("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DEPTH_UNIT_ID INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SUB_NAVIGATIONAL_AREA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEMX_CHARTMX_CHART"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXRCL_INDEXMX_RCL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NATIONALITY VARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "REVISION_DATE STRING"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "WKT_GEOMETRY VARCHAR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE TABLE BRUT_S"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "EDITION_DATE STRING"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PROJECTION VARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "REVISION_NUMBER INT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEMX_PLANMX_PLAN"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UPDATE_OF VARCHAR ("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "WKT_GEOMETRY STRING"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CHART_NUM VARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "EDITION_NUMBER INT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXIDX_POI_XYPOI"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PLAN_LEVEL INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PLAN_NAME VARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SCALE INTEGER NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "WKB_GEOMETRY IMAGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COMMENT NVARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MAJOR_VERSION INT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MINOR_VERSION INT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PLAN_NUM VARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SOURCE_ID INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEMX_RCLMX_RCL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "WKB_GEOMETRY TEXT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COVERAGE VARCHAR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FID_PLAN INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MULTIPOLYGON ((("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UPD_DATE VARCHAR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "KEY_VERSION INT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SOURCE VARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEFILESFILES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ")  PRIMARY KEY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE TABLE S"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NAME NVARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "REGION INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TITLE VARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DATABLOB BLOB"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FEATURE IMAGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "OBJ_ID BIGINT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SQLITE FORMAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_FIELDSBRUT_S"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CAT_PRODDATE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE INDEX"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TYPE VARCHAR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CAT_ISWORLD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DESCRIPTION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FAIRWYDRVAL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FLOAT  NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEBRUT_S"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEPOIPOI"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BLOB  NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CACHE SIZE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CAT_FORMAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CAT_STATUS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "GEOM IMAGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TEXT  NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "XMAX FLOAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "XMIN FLOAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "YMAX FLOAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "YMIN FLOAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_OBJECTS ("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "-TABLEMX_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ARENINFOM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BCNISDCON"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DESC TEXT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NUMOFATTR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TIMESTAMP"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_FIELDS ("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_OBJECTS("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_OBJECTSS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "C BIGINT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CAT_TYPE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "R BIGINT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_FIELDS("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DOCOBJL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "OBJTYPE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "RELATED"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TOBJNAM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TSCAMIN"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ACCESS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ADDRES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BCNLAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BCNSPP"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BERTHS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BERTNO"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BOYINB"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BOYLAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BRIDGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CATHRB"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CBLOHD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CLEVEL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CMAPST"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COLOUR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CRANES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CRDCAR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CRNCAP"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CTYNAM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DAMCON"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DANGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DATEND"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DATSTA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DEPARE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DISACC"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DRYDOC"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DSTRCT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DWRTPT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ENTVAD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "E_MAIL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FAXNUM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FLODOC"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FRENUM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FSHZNE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INFORM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INTCON"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LATVAL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LIGHTS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LONVAL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MAXDRA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MAXLEN"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NOBJNM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NTXTDS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PERSTA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PICREP"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PLEVEL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PMNGMT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PO_BOX"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PROHIB"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "REFUGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SORIND"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SPELIM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TELCOD"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TELNUM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "VERLEN"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "WEBSIT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COAST"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TIME_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".DBV"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CODE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "RCLR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "RDAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "REND"
+    CaseSensitive: false

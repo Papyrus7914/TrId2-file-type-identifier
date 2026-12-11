@@ -1,0 +1,14 @@
+Name: Blender scene description (compressed)
+URL: "https://en.wikipedia.org/wiki/Blender_(software)"
+FileNameExtensions: ["blend"]
+MimeType: application/x-blender
+DetectionPatterns:
+  - Pos: 0
+    #        (           /
+    Bytes: [0x28, 0xB5, 0x2F, 0xFD]
+  - Pos: 14
+    AsciiString: "BLENDER"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "BLENDER"
+    CaseSensitive: false

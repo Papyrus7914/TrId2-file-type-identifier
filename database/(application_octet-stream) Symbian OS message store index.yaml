@@ -1,0 +1,15 @@
+Name: Symbian OS message store index
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "P\0\0\x10k<\0\x10\0\0\0\0Y7\xE2$"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "MMSNOTIFICATIONS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SMS SERVICE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DELETED"
+    CaseSensitive: false

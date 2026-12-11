@@ -1,0 +1,20 @@
+Name: Leisure Suit Larry 1 save game
+URL: "https://www.mobygames.com/game/379/leisure-suit-larry-in-the-land-of-the-lounge-lizards/"
+FileNameExtensions: ["1", "2", "3"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 30
+    AsciiString: "\0\xDF\x05LLLLL\0\0"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "WALLET\0BREATH SPRAY\0POCKET LINT\0WRIST WATCH\0APPLE\0DIAMOND RING\0GLASS OF WHISKEY\0REMOTE CONTROL\0ROSE\0PROPHYLACTIC\0USED PROPHYLACTIC\0BOX OF CANDY\0INFLATABLE DOLL\0DISCO PASS\0POCKET KNIFE\0BOTTLE OF WINE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MAGAZINE\0HAMMER\0BOTTLE OF PILLS\0ROPE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LLLLL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "JUGS"
+    CaseSensitive: false

@@ -1,0 +1,17 @@
+Name: "Broken Sword 2.5: The Return of the Templars save game"
+URL: "https://www.mobygames.com/game/36679/broken-sword-25-the-return-of-the-templars/"
+FileNameExtensions: ["b25s"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "BS25SAVEGAME "
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "IDATX"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "IEND"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "IHDR"
+    CaseSensitive: false

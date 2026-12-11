@@ -1,0 +1,14 @@
+Name: Portable Markdown (v0.1)
+URL: "https://github.com/portable-markdown/spec"
+FileNameExtensions: ["pmd"]
+MimeType: text/vnd.portable-markdown
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "%PMD-0.1"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "BODY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "META"
+    CaseSensitive: false

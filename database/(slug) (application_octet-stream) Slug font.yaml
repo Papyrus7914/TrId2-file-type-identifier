@@ -1,0 +1,14 @@
+Name: Slug font
+URL: "https://sluglibrary.com/"
+FileNameExtensions: ["slug"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "guls`\a\0\0fnt"
+    CaseSensitive: true
+  - Pos: 44
+    AsciiString: "PMOC"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "PMOC"
+    CaseSensitive: false

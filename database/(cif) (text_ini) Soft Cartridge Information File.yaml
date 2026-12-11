@@ -1,0 +1,44 @@
+Name: Soft Cartridge Information File
+Description: Used by Good Software Corporation SoftCartridge installer.
+FileNameExtensions: ["cif"]
+MimeType: text/ini
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "[cartridge]\r\nname="
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "NUMBER OF FONTS IN CARTRIDGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NAME OF CARTRIDGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NAME OF PACK FILE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SIZE IN KBYTES"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FILENAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FONTID"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ORIENT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PKNAME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FONT1"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FONT2"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FONT3"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "POINT"
+    CaseSensitive: false

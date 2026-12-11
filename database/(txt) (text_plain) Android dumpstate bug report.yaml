@@ -1,0 +1,80 @@
+Name: Android dumpstate bug report
+URL: "https://android.googlesource.com/platform/frameworks/native/+/main/cmds/dumpstate/"
+FileNameExtensions: ["txt"]
+MimeType: text/plain
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "========================================================\n== dumpstate: "
+    CaseSensitive: true
+  - Pos: 75
+    AsciiString: "-"
+    CaseSensitive: true
+  - Pos: 78
+    AsciiString: "-"
+    CaseSensitive: true
+  - Pos: 81
+    AsciiString: " "
+    CaseSensitive: true
+  - Pos: 84
+    AsciiString: ":"
+    CaseSensitive: true
+  - Pos: 87
+    AsciiString: ":"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "BUILD FINGERPRINT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "LINUX VERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COMMAND LINE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "RELEASE-KEYS"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INCREMENTAL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BOOTLOADER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DISPLAY ID"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BASEBAND"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "OPERATOR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "ANDROID"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CARRIER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NETWORK"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PRODUCT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DEVICE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "KERNEL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "BRAND"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MODEM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "RADIO"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "USER"
+    CaseSensitive: false

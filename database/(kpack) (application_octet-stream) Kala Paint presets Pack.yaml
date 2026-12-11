@@ -1,0 +1,34 @@
+Name: Kala Paint presets Pack
+FileNameExtensions: ["kpack"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    #        P     K
+    Bytes: [0x50, 0x4B, 0x03, 0x04]
+  - Pos: 30
+    AsciiString: "manifest.json{\n    \"app\": \"Kala Paint\",\n    \"author\": \""
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "BRUSHFORMATVERSION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".BRUSHBRSH"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "KALA PAINT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MANIFEST."
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".BRUSHPK"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "AUTHOR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".JSON"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NAME"
+    CaseSensitive: false

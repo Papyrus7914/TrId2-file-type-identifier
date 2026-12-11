@@ -1,0 +1,26 @@
+Name: LightBurn Art library
+URL: "https://lightburnsoftware.com/collections/lightburn"
+FileNameExtensions: ["lbart"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 4
+    AsciiString: "\0\0"
+    CaseSensitive: true
+  - Pos: 8
+    AsciiString: "\x89PNG\r\n\x1A\n\0\0\0\rIHDR\0\0\x01\0\0\0\x01\0\b\x06\0\0\0\\r\xA8f\0\0\0\tpHYs\0\0\v\x13\0\0\v\x13\x01\0\x9A\x9C\x18\0\0"
+    CaseSensitive: true
+  - Pos: 66
+    AsciiString: "IDATx\x9C"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "IDATX"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "IEND"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "IHDR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PHYS"
+    CaseSensitive: false

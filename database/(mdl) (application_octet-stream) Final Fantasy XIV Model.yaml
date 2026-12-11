@@ -1,0 +1,10 @@
+Name: Final Fantasy XIV Model
+URL: "https://github.com/xivdev/Penumbra"
+FileNameExtensions: ["mdl"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    Bytes: [0x06, 0x00, 0x00, 0x01]
+  - Pos: any
+    AsciiString: ".MTRL"
+    CaseSensitive: false

@@ -1,0 +1,11 @@
+Name: RetroArch save State (v1)
+URL: "https://en.wikipedia.org/wiki/RetroArch"
+FileNameExtensions: ["state"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "#RZIPv\x01#"
+    CaseSensitive: true
+  - Pos: 24
+    #        x
+    Bytes: [0x78, 0x9C]

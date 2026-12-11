@@ -1,0 +1,233 @@
+Name: MapMedia 3D data
+URL: "https://mytimezero.com/charts-catalog"
+FileNameExtensions: ["dbt"]
+MimeType: application/octet-stream
+DetectionPatterns:
+  - Pos: 0
+    AsciiString: "SQLite format 3"
+    CaseSensitive: true
+  - Pos: any
+    AsciiString: "CREATE UNIQUE INDEX ID_REGION_MX_REGION_INDEX ON MX_REGION(ID_REGION)C"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE UNIQUE INDEX UPD_NAME_MX_UPDATE_INDEX ON MX_UPDATE(UPD_NAME)"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE UNIQUE INDEX L_MX_COVERAGE_INDEX ON MX_COVERAGE(L)"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE UNIQUE INDEX FID_MX_CHART_INDEX ON MX_CHART(FID)Q"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE UNIQUE INDEX FID_MX_PLAN_INDEX ON MX_PLAN(FID)T"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXSQLITE_AUTOINDEX_REF_SOUNDING_DATUM_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEREF_SOUNDING_DATUMREF_SOUNDING_DATUM"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXID_REGION_MX_REGION_INDEXMX_REGION"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXUPD_NAME_MX_UPDATE_INDEXMX_UPDATE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXL_MX_COVERAGE_INDEXMX_COVERAGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXSQLITE_AUTOINDEX_MX_COVERAGE_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(FID INTEGER NOT NULL PRIMARY KEY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXSQLITE_AUTOINDEX_MX_UPDATE_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MANUFACTURER_ID INTEGER NOT NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "{INDEXFID_MX_CHART_INDEXMX_CHART"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(FID INTEGER PRIMARY KEY UNIQUE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "WINDEXFID_MX_PLAN_INDEXMX_PLAN"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(L INTEGER PRIMARY KEY UNIQUE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "(UPD_NAME VARCHAR PRIMARY KEY"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXSQLITE_AUTOINDEX_MX_RCL_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEMX_COVERAGEMX_COVERAGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CHART_FID INTEGER NOT NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CAT_NAME_MX_CATALOG_INDEX"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DISPLAY_PRIORITY TINYINT)"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "GEODETIC_DATUM_ID INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SOUNDING_DATUM_ID INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HEIGHT_DATUM_ID INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEMX_UPDATEMX_UPDATE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "FORMAT_ID INT NOT NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "HEIGHT_UNIT_ID INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "REVISION_DATE DATETIME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CHART_TITLE NVARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DEPTH_UNIT_ID INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "EDITION_DATE DATETIME"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEMX_CHARTMX_CHART"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "NATIONALITY VARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "WKB_GEOMETRY IMAGE)P"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_REF_GEODETIC_DATUM_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PROJECTION VARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "REVISION_NUMBER INT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TABLEMX_PLANMX_PLAN"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CHART_NUM VARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "EDITION_NUMBER INT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "L TINYINT NOT NULL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PLAN_NAME VARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_REF_HEIGHT_DATUM_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "}TABLEMX_RCLMX_RCL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COMMENT NVARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "COVERAGE VARCHAR)"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PLAN_NUM VARCHAR("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SOURCE_ID INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UPD_DATE VARCHAR)"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_REF_HEIGHT_UNIT_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_REF_DEPTH_UNIT_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "DATABLOB IMAGE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "REGION INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "PRIMARY KEY ("
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SCALE INTEGER"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "SQLITE FORMAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TINCACHE SIZE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "UNIT VARCHAR)"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "CREATE TABLE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "XMAX FLOAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "XMIN FLOAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "YMAX FLOAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "YMIN FLOAT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "MAPMEDIA"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "YMIN NUL"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "_BACKUP_"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "POLYGON"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TERRAIN"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ")TABLE"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "INDEXR"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: ".DBT"
+    CaseSensitive: false
+  - Pos: any
+    AsciiString: "TEXT"
+    CaseSensitive: false
